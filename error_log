@@ -1,0 +1,135 @@
+[12-Aug-2025 01:31:24 UTC] PHP Fatal error:  Uncaught Error: Class "Locale" not found in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php:137
+Stack trace:
+#0 /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php(56): format_number(6.0, 2, NULL, Array)
+#1 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(152): number_to_size(6.0, 2)
+#2 /home/bps1473/public_html/ppd-online/ppd/app/Views/errors/html/error_exception.php(384): CodeIgniter\Debug\BaseExceptionHandler::describeMemory(6291456)
+#3 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(248): include('/home/bps1473/p...')
+#4 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(251): CodeIgniter\Debug\BaseExceptionHandler->CodeIgniter\Debug\{closure}()
+#5 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/ExceptionHandler.php(112): CodeIgniter\Debug\BaseExceptionHandler->render(Object(Error), 500, '/home/bps1473/p...')
+#6 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/Exceptions.php(146): CodeIgniter\Debug\ExceptionHandler->handle(Object(Error), Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), 500, 1)
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(Error))
+#8 {main}
+  thrown in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php on line 137
+[20-Aug-2025 03:50:05 UTC] PHP Fatal error:  Uncaught Error: Class "Locale" not found in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php:137
+Stack trace:
+#0 /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php(56): format_number(6.0, 2, NULL, Array)
+#1 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(152): number_to_size(6.0, 2)
+#2 /home/bps1473/public_html/ppd-online/ppd/app/Views/errors/html/error_exception.php(384): CodeIgniter\Debug\BaseExceptionHandler::describeMemory(6291456)
+#3 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(248): include('/home/bps1473/p...')
+#4 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(251): CodeIgniter\Debug\BaseExceptionHandler->CodeIgniter\Debug\{closure}()
+#5 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/ExceptionHandler.php(112): CodeIgniter\Debug\BaseExceptionHandler->render(Object(Error), 500, '/home/bps1473/p...')
+#6 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/Exceptions.php(146): CodeIgniter\Debug\ExceptionHandler->handle(Object(Error), Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), 500, 1)
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(Error))
+#8 {main}
+  thrown in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php on line 137
+[20-Aug-2025 03:53:38 UTC] PHP Fatal error:  Uncaught Error: Class "Locale" not found in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php:137
+Stack trace:
+#0 /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php(56): format_number(6.0, 2, NULL, Array)
+#1 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(152): number_to_size(6.0, 2)
+#2 /home/bps1473/public_html/ppd-online/ppd/app/Views/errors/html/error_exception.php(384): CodeIgniter\Debug\BaseExceptionHandler::describeMemory(6291456)
+#3 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(248): include('/home/bps1473/p...')
+#4 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(251): CodeIgniter\Debug\BaseExceptionHandler->CodeIgniter\Debug\{closure}()
+#5 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/ExceptionHandler.php(112): CodeIgniter\Debug\BaseExceptionHandler->render(Object(Error), 500, '/home/bps1473/p...')
+#6 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/Exceptions.php(146): CodeIgniter\Debug\ExceptionHandler->handle(Object(Error), Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), 500, 1)
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(Error))
+#8 {main}
+  thrown in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php on line 137
+[20-Aug-2025 07:12:50 UTC] PHP Fatal error:  Uncaught Error: Class "Locale" not found in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php:137
+Stack trace:
+#0 /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php(56): format_number(6.0, 2, NULL, Array)
+#1 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(152): number_to_size(6.0, 2)
+#2 /home/bps1473/public_html/ppd-online/ppd/app/Views/errors/html/error_exception.php(384): CodeIgniter\Debug\BaseExceptionHandler::describeMemory(6291456)
+#3 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(248): include('/home/bps1473/p...')
+#4 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(251): CodeIgniter\Debug\BaseExceptionHandler->CodeIgniter\Debug\{closure}()
+#5 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/ExceptionHandler.php(112): CodeIgniter\Debug\BaseExceptionHandler->render(Object(Error), 500, '/home/bps1473/p...')
+#6 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/Exceptions.php(146): CodeIgniter\Debug\ExceptionHandler->handle(Object(Error), Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), 500, 1)
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(Error))
+#8 {main}
+  thrown in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php on line 137
+[24-Oct-2025 03:23:58 UTC] PHP Fatal error:  Uncaught Error: Class "Locale" not found in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php:137
+Stack trace:
+#0 /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php(56): format_number(4.0, 2, NULL, Array)
+#1 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(152): number_to_size(4.0, 2)
+#2 /home/bps1473/public_html/ppd-online/ppd/app/Views/errors/html/error_exception.php(384): CodeIgniter\Debug\BaseExceptionHandler::describeMemory(4194304)
+#3 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(248): include('/home/bps1473/p...')
+#4 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(251): CodeIgniter\Debug\BaseExceptionHandler->CodeIgniter\Debug\{closure}()
+#5 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/ExceptionHandler.php(112): CodeIgniter\Debug\BaseExceptionHandler->render(Object(Error), 500, '/home/bps1473/p...')
+#6 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/Exceptions.php(146): CodeIgniter\Debug\ExceptionHandler->handle(Object(Error), Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), 500, 1)
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(Error))
+#8 {main}
+  thrown in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php on line 137
+[03-Nov-2025 07:24:48 UTC] PHP Fatal error:  Uncaught Error: Class "Locale" not found in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php:137
+Stack trace:
+#0 /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php(56): format_number(4.0, 2, NULL, Array)
+#1 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(152): number_to_size(4.0, 2)
+#2 /home/bps1473/public_html/ppd-online/ppd/app/Views/errors/html/error_exception.php(384): CodeIgniter\Debug\BaseExceptionHandler::describeMemory(4194304)
+#3 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(248): include('/home/bps1473/p...')
+#4 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(251): CodeIgniter\Debug\BaseExceptionHandler->CodeIgniter\Debug\{closure}()
+#5 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/ExceptionHandler.php(112): CodeIgniter\Debug\BaseExceptionHandler->render(Object(Error), 500, '/home/bps1473/p...')
+#6 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/Exceptions.php(146): CodeIgniter\Debug\ExceptionHandler->handle(Object(Error), Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), 500, 1)
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(Error))
+#8 {main}
+  thrown in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php on line 137
+[04-Nov-2025 02:54:39 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 8.0.30. in /home/bps1473/public_html/ppd-online/ppd/vendor/composer/platform_check.php on line 24
+[04-Nov-2025 02:55:11 UTC] PHP Fatal error:  Uncaught Error: Class "Locale" not found in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php:137
+Stack trace:
+#0 /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php(56): format_number(4.0, 2, NULL, Array)
+#1 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(152): number_to_size(4.0, 2)
+#2 /home/bps1473/public_html/ppd-online/ppd/app/Views/errors/html/error_exception.php(384): CodeIgniter\Debug\BaseExceptionHandler::describeMemory(4194304)
+#3 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(248): include('/home/bps1473/p...')
+#4 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(251): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():242}()
+#5 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/ExceptionHandler.php(112): CodeIgniter\Debug\BaseExceptionHandler->render(Object(Error), 500, '/home/bps1473/p...')
+#6 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/Exceptions.php(145): CodeIgniter\Debug\ExceptionHandler->handle(Object(Error), Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), 500, 1)
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(Error))
+#8 {main}
+  thrown in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php on line 137
+[04-Nov-2025 02:55:40 UTC] PHP Fatal error:  Uncaught Error: Class "Locale" not found in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php:137
+Stack trace:
+#0 /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php(56): format_number(4.0, 2, NULL, Array)
+#1 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(152): number_to_size(4.0, 2)
+#2 /home/bps1473/public_html/ppd-online/ppd/app/Views/errors/html/error_exception.php(384): CodeIgniter\Debug\BaseExceptionHandler::describeMemory(4194304)
+#3 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(248): include('/home/bps1473/p...')
+#4 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(251): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():242}()
+#5 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/ExceptionHandler.php(112): CodeIgniter\Debug\BaseExceptionHandler->render(Object(Error), 500, '/home/bps1473/p...')
+#6 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/Exceptions.php(145): CodeIgniter\Debug\ExceptionHandler->handle(Object(Error), Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), 500, 1)
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(Error))
+#8 {main}
+  thrown in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php on line 137
+[04-Nov-2025 02:56:00 UTC] PHP Fatal error:  Uncaught Error: Class "Locale" not found in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php:137
+Stack trace:
+#0 /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php(56): format_number(4.0, 2, NULL, Array)
+#1 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(152): number_to_size(4.0, 2)
+#2 /home/bps1473/public_html/ppd-online/ppd/app/Views/errors/html/error_exception.php(384): CodeIgniter\Debug\BaseExceptionHandler::describeMemory(4194304)
+#3 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(248): include('/home/bps1473/p...')
+#4 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(251): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():242}()
+#5 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/ExceptionHandler.php(112): CodeIgniter\Debug\BaseExceptionHandler->render(Object(Error), 500, '/home/bps1473/p...')
+#6 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/Exceptions.php(145): CodeIgniter\Debug\ExceptionHandler->handle(Object(Error), Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), 500, 1)
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(Error))
+#8 {main}
+  thrown in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php on line 137
+[04-Nov-2025 02:56:35 UTC] PHP Fatal error:  Uncaught Error: Class "Locale" not found in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php:137
+Stack trace:
+#0 /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php(56): format_number()
+#1 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(152): number_to_size()
+#2 /home/bps1473/public_html/ppd-online/ppd/app/Views/errors/html/error_exception.php(384): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(248): include('/home/bps1473/p...')
+#4 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(251): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():242}()
+#5 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/ExceptionHandler.php(112): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/Exceptions.php(145): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php on line 137
+[04-Nov-2025 02:59:51 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 8.0.30. in /home/bps1473/public_html/ppd-online/ppd/vendor/composer/platform_check.php on line 24
+[04-Nov-2025 03:00:43 UTC] PHP Fatal error:  Declaration of CodeIgniter\I18n\TimeTrait::createFromTimestamp(int $timestamp, $timezone = null, ?string $locale = null) must be compatible with DateTimeImmutable::createFromTimestamp(int|float $timestamp): CodeIgniter\Autoloader\Autoloader in /home/bps1473/public_html/ppd-online/ppd/framework/I18n/TimeTrait.php on line 266
+[04-Nov-2025 03:01:19 UTC] PHP Fatal error:  Uncaught Error: Class "Locale" not found in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php:137
+Stack trace:
+#0 /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php(56): format_number()
+#1 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(152): number_to_size()
+#2 /home/bps1473/public_html/ppd-online/ppd/app/Views/errors/html/error_exception.php(384): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(248): include('/home/bps1473/p...')
+#4 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/BaseExceptionHandler.php(251): CodeIgniter\Debug\BaseExceptionHandler->CodeIgniter\Debug\{closure}()
+#5 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/ExceptionHandler.php(112): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/bps1473/public_html/ppd-online/ppd/framework/Debug/Exceptions.php(146): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown in /home/bps1473/public_html/ppd-online/ppd/framework/Helpers/number_helper.php on line 137
